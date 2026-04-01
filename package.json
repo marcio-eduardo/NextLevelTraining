@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/marcio-eduardo/NextLevelTraining#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.1"
   },
   "devDependencies": {
     "nodemon": "^2.0.4"
